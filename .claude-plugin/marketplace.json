@@ -1,0 +1,14 @@
+{
+  "name": "coreautomata",
+  "description": "CoreAutomata plugins for Claude Code: mobile QA on real Android and iOS devices.",
+  "owner": {
+    "name": "CoreAutomata"
+  },
+  "plugins": [
+    {
+      "name": "coreautomata",
+      "source": "./",
+      "description": "CoreAutomata mobile QA tools"
+    }
+  ]
+}

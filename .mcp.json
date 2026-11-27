@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coreautomata": {
+      "type": "http",
+      "url": "https://api.coreautomata.com/mcp"
+    }
+  }
+}

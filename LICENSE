@@ -1,0 +1,32 @@
+CoreAutomata Claude Code Plugin License
+
+Copyright (c) 2026 CoreAutomata. All rights reserved.
+
+This plugin (every file in this folder, including its skills, its MCP server
+configuration and its bin/coreautomata launcher) is proprietary commercial
+software. It is licensed, not sold.
+
+1. Use. You may install and use unmodified copies of this plugin, only to
+   connect Claude Code to the CoreAutomata service under a CoreAutomata
+   account, and only as permitted by the CoreAutomata Terms of Service
+   (https://www.coreautomata.com/terms).
+
+2. Restrictions. You may not redistribute, sublicense, sell, rent, publish or
+   otherwise make this plugin or any modified copy of it available to others,
+   except by pointing them to the official CoreAutomata distribution. You may
+   not remove or change this notice.
+
+3. The service. The CoreAutomata service, the CoreAutomata command line
+   (@coreautomata/cli, which the launcher downloads from npm) and the
+   CoreAutomata MCP server are proprietary and commercial, and are governed by
+   their own terms. This license grants no rights in them.
+
+4. No warranty. THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+   A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+   COREAUTOMATA IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM THE PLUGIN OR ITS USE.
+
+5. Termination. This license ends automatically if you breach it or when your
+   right to use the CoreAutomata service ends. You must then delete your
+   copies of the plugin.

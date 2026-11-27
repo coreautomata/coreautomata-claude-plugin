@@ -1,0 +1,12 @@
+{
+  "name": "coreautomata",
+  "version": "0.3.1",
+  "description": "CoreAutomata mobile QA tools: inspect builds and the captured app map, run test cases and natural-language intents on your real Android and iOS devices, and triage failures. Connects to the CoreAutomata MCP server at api.coreautomata.com with OAuth sign-in in your browser; its bin/coreautomata launcher downloads @coreautomata/cli from npm when run. Proprietary commercial software; requires a CoreAutomata account.",
+  "author": {
+    "name": "CoreAutomata"
+  },
+  "homepage": "https://www.coreautomata.com",
+  "privacyPolicyUrl": "https://www.coreautomata.com/privacy",
+  "license": "LicenseRef-CoreAutomata-Proprietary",
+  "keywords": ["mobile", "qa", "testing", "android", "ios", "devices"]
+}

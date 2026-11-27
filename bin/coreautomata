@@ -1,0 +1,2 @@
+#!/bin/sh
+exec npx --yes @coreautomata/cli@0.4.0 "$@"
