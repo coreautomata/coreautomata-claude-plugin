@@ -55,9 +55,9 @@ the plugin, revoke it on the CoreAutomata **Integrations** page.
 - **OAuth sign-in in your browser.** Sign-in and consent happen on CoreAutomata's own
   pages (`api.coreautomata.com` and `app.coreautomata.com`); Claude Code stores the
   resulting access and refresh tokens. CoreAutomata keeps only hashes of them.
-- **The local-build skill's upload step downloads `@coreautomata/cli@0.4.0` from npm**
-  (`npx`, from `registry.npmjs.org`) when you approve it. Nothing is downloaded when you
-  only use the MCP tools.
+- **No local commands.** The plugin runs nothing on your machine and downloads nothing.
+  The local-build skill asks you to upload the build yourself (in the web app, or with
+  the CLI as below).
 
 The plugin does not read your conversation or files on its own. See the CoreAutomata privacy policy:
 https://www.coreautomata.com/privacy
@@ -67,7 +67,7 @@ https://www.coreautomata.com/privacy
 - The `coreautomata` MCP server (tools appear as
   `mcp__plugin_coreautomata_coreautomata__<tool>`).
 - Skills:
-  - `coreautomata-verify-local-build`: upload a local build, check it with intents, save
+  - `coreautomata-verify-local-build`: check a build you uploaded with intents, save
     passing checks as draft cases.
   - `coreautomata-regression-triage`: explain what broke in a failed run and draft a bug.
   - `coreautomata-ci-gate`: add a GitHub Actions gate with JUnit results.
@@ -118,10 +118,10 @@ tools are named `mcp__coreautomata__<tool>`, so allow them by that name in headl
 
 The MCP server is remote and cannot read files on your computer, and OAuth sign-in
 covers MCP calls only: the CoreAutomata REST API, which uploads use, always needs an API
-key. The `coreautomata-verify-local-build` skill uploads with the CLI
-(`npx @coreautomata/cli@0.4.0 upload …`), reading a scoped key from
-`COREAUTOMATA_API_KEY`. The upload is not pre-approved: Claude Code asks you before each
-one, so check that the command has no `--api-base` (it would send your key to that host).
+key. The plugin itself never uploads: upload in the web app, or run
+`npx @coreautomata/cli@0.4.0 upload <path> --project <project_id>` in your own terminal
+with a scoped key in `COREAUTOMATA_API_KEY` (never add `--api-base`: it would send your
+key to that host).
 
 To give the agent an `upload_build` tool, add the local stdio server from the CLI. It
 forwards every CoreAutomata tool, resource and prompt and adds `upload_build`, which

@@ -16,7 +16,7 @@ server configuration) is proprietary commercial software. It is licensed, not so
    not remove or change this notice.
 
 3. The service. The CoreAutomata service, the CoreAutomata command line
-   (@coreautomata/cli, which the local-build skill downloads from npm) and the
+   (@coreautomata/cli) and the
    CoreAutomata MCP server are proprietary and commercial, and are governed by
    their own terms. This license grants no rights in them.
 
