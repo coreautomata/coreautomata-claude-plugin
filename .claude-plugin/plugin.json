@@ -1,12 +1,17 @@
 {
   "name": "coreautomata",
-  "version": "0.3.3",
+  "displayName": "CoreAutomata",
+  "version": "0.3.4",
   "description": "CoreAutomata mobile QA tools: inspect builds and the captured app map, run test cases and natural-language intents on your real Android and iOS devices, and triage failures. Connects to the CoreAutomata MCP server at api.coreautomata.com with OAuth sign-in in your browser; its local-build skill uploads builds with @coreautomata/cli from npm. Proprietary commercial software; requires a CoreAutomata account.",
   "author": {
     "name": "CoreAutomata"
   },
   "homepage": "https://www.coreautomata.com",
+  "repository": "https://github.com/coreautomata/coreautomata-claude-plugin",
+  "documentationUrl": "https://www.coreautomata.com/docs/mcp",
+  "supportUrl": "mailto:support@coreautomata.com",
   "privacyPolicyUrl": "https://www.coreautomata.com/privacy",
+  "termsOfServiceUrl": "https://www.coreautomata.com/terms",
   "license": "LicenseRef-CoreAutomata-Proprietary",
   "keywords": ["mobile", "qa", "testing", "android", "ios", "devices"]
 }
