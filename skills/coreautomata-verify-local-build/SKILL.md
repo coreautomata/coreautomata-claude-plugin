@@ -1,7 +1,6 @@
 ---
 name: coreautomata-verify-local-build
 description: Upload a locally built Android or iOS app to CoreAutomata, check it on a real device with natural-language intents, and save passing checks as draft test cases. Use when the user has just built an .apk, .xapk or .ipa and wants to verify a change on a device.
-allowed-tools: mcp__plugin_coreautomata_coreautomata__list_projects, mcp__plugin_coreautomata_coreautomata__get_project_overview, mcp__plugin_coreautomata_coreautomata__get_build, mcp__plugin_coreautomata_coreautomata__explore_app_map, mcp__plugin_coreautomata_coreautomata__list_devices, mcp__plugin_coreautomata_coreautomata__get_run, mcp__plugin_coreautomata_coreautomata__get_failure_report
 ---
 
 # Verify a local build on a real device

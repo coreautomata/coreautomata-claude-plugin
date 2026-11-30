@@ -1,7 +1,6 @@
 ---
 name: coreautomata-verify-feature
 description: Check that a feature works in the mobile app on a real device - map the feature to screens in the CoreAutomata app map, turn it into natural-language intents, and run them. Use when the user asks "does <feature> work?" or wants a feature checked on a device.
-allowed-tools: mcp__plugin_coreautomata_coreautomata__list_projects, mcp__plugin_coreautomata_coreautomata__get_project_overview, mcp__plugin_coreautomata_coreautomata__get_build, mcp__plugin_coreautomata_coreautomata__explore_app_map, mcp__plugin_coreautomata_coreautomata__search_test_cases, mcp__plugin_coreautomata_coreautomata__list_devices, mcp__plugin_coreautomata_coreautomata__get_run, mcp__plugin_coreautomata_coreautomata__get_failure_report
 ---
 
 # Verify a feature on a device

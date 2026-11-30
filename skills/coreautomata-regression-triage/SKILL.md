@@ -1,7 +1,6 @@
 ---
 name: coreautomata-regression-triage
 description: Triage a failed CoreAutomata run - read the failure evidence, compare against the previous build, separate regressions from flaky tests and device problems, and draft a bug report. Use when a CoreAutomata run failed or the user asks what broke.
-allowed-tools: mcp__plugin_coreautomata_coreautomata__list_projects, mcp__plugin_coreautomata_coreautomata__get_project_overview, mcp__plugin_coreautomata_coreautomata__get_run, mcp__plugin_coreautomata_coreautomata__get_failure_report, mcp__plugin_coreautomata_coreautomata__compare_builds, mcp__plugin_coreautomata_coreautomata__get_build, mcp__plugin_coreautomata_coreautomata__search_test_cases
 ---
 
 # Triage a failed run

@@ -1,7 +1,7 @@
 ---
 name: coreautomata-ci-gate
 description: Add a CoreAutomata device-test gate to a GitHub Actions workflow - run a tagged suite (or the smoke cases) on real devices for every pull request and fail the job on regressions, with JUnit results. Use when the user wants CoreAutomata in CI.
-allowed-tools: Read, Glob, mcp__plugin_coreautomata_coreautomata__list_projects, mcp__plugin_coreautomata_coreautomata__get_project_overview, mcp__plugin_coreautomata_coreautomata__search_test_cases, mcp__plugin_coreautomata_coreautomata__list_devices
+allowed-tools: Read, Glob
 ---
 
 # Gate CI on CoreAutomata

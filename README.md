@@ -55,12 +55,11 @@ the plugin, revoke it on the CoreAutomata **Integrations** page.
 - **OAuth sign-in in your browser.** Sign-in and consent happen on CoreAutomata's own
   pages (`api.coreautomata.com` and `app.coreautomata.com`); Claude Code stores the
   resulting access and refresh tokens. CoreAutomata keeps only hashes of them.
-- **`bin/coreautomata` downloads `@coreautomata/cli@0.4.0` from npm** (with
-  `npx --yes`, from `registry.npmjs.org`) each time it runs, and so does the local-build
-  skill's upload step. Nothing is downloaded when you only use the MCP tools.
+- **The local-build skill's upload step downloads `@coreautomata/cli@0.4.0` from npm**
+  (`npx`, from `registry.npmjs.org`) when you approve it. Nothing is downloaded when you
+  only use the MCP tools.
 
-`plugin.json` lists these three hosts under `network.hosts`. The plugin does not read
-your conversation or files on its own. See the CoreAutomata privacy policy:
+The plugin does not read your conversation or files on its own. See the CoreAutomata privacy policy:
 https://www.coreautomata.com/privacy
 
 ## What you get
@@ -74,8 +73,9 @@ https://www.coreautomata.com/privacy
   - `coreautomata-ci-gate`: add a GitHub Actions gate with JUnit results.
   - `coreautomata-verify-feature`: map a feature to screens and check it on a device.
 
-Read tools are pre-approved inside the skills; tools that start runs, cancel runs or
-save cases always ask you first. Runs spend agent actions from your plan (and the
+The skills pre-approve no CoreAutomata tool: Claude Code asks before each call unless you
+allow the read tools in your own permission settings. Keep tools that start runs, cancel
+runs or save cases on ask. Runs spend agent actions from your plan (and the
 connection's budget); use a dry run to see the cost.
 
 Text captured from your app (`app_content`) and text written by people
@@ -170,11 +170,6 @@ The stdio server's tools are `mcp__coreautomata__<tool>`; they do not collide wi
 plugin, but they do collide with a server added by hand with
 `claude mcp add --transport http coreautomata …` or the CI `.mcp.json` above. Use one of
 those, not several.
-
-**`bin/coreautomata`.** The plugin also ships a `bin/coreautomata` launcher that runs
-`npx --yes @coreautomata/cli@0.4.0`, downloading that CLI version from npm. Whether
-Claude Code puts a plugin's `bin/` folder on the Bash tool's `PATH` has not been verified
-yet, so the skill keeps the pinned `npx` command.
 
 ## License
 
