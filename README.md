@@ -53,14 +53,15 @@ the plugin, revoke it on the CoreAutomata **Integrations** page.
   screenshot links in them are signed URLs that expire after 5 minutes but stay in
   your conversation.
 - **OAuth sign-in in your browser.** Sign-in and consent happen on CoreAutomata's own
-  pages; Claude Code stores the resulting access and refresh tokens. CoreAutomata keeps
-  only hashes of them.
+  pages (`api.coreautomata.com` and `app.coreautomata.com`); Claude Code stores the
+  resulting access and refresh tokens. CoreAutomata keeps only hashes of them.
 - **`bin/coreautomata` downloads `@coreautomata/cli@0.4.0` from npm** (with
-  `npx --yes`) each time it runs, and so does the local-build skill's upload step. Nothing
-  is downloaded when you only use the MCP tools.
+  `npx --yes`, from `registry.npmjs.org`) each time it runs, and so does the local-build
+  skill's upload step. Nothing is downloaded when you only use the MCP tools.
 
-The plugin does not read your conversation or files on its own. See the CoreAutomata
-privacy policy: https://www.coreautomata.com/privacy
+`plugin.json` lists these three hosts under `network.hosts`. The plugin does not read
+your conversation or files on its own. See the CoreAutomata privacy policy:
+https://www.coreautomata.com/privacy
 
 ## What you get
 
