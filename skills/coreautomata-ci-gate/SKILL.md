@@ -77,8 +77,7 @@ with `claude mcp add ... coreautomata ...`, the same tools are `mcp__coreautomat
    - create a key on the CoreAutomata Integrations page: scopes **read** and **run**,
      only this project, a monthly action budget (for example 50), 90-day expiry;
    - add it as the repository secret `COREAUTOMATA_API_KEY`
-     (Settings → Secrets and variables → Actions → New repository secret);
-   - optionally set the `base-url` input for a non-production server.
+     (Settings → Secrets and variables → Actions → New repository secret).
 
    Pull requests from forks get no repository secrets, so the step exits 2 (missing
    key) there, and `checks: write` does not apply to them. Suggest skipping the job for

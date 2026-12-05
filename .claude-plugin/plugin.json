@@ -1,7 +1,7 @@
 {
   "name": "coreautomata",
   "displayName": "CoreAutomata",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "CoreAutomata mobile QA tools: inspect builds and the captured app map, run test cases and natural-language intents on your real Android and iOS devices, and triage failures. Connects to the CoreAutomata MCP server at api.coreautomata.com with OAuth sign-in in your browser. The plugin runs no local commands. Proprietary commercial software; requires a CoreAutomata account.",
   "author": {
     "name": "CoreAutomata"
